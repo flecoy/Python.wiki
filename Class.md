@@ -44,6 +44,14 @@ Un langage semi-interprété est traité par un interprète. Mais au lieu de tra
   * Secondary Prompt = ...
 	* A utiliser dans le cas de conditions
   
+```
+P:\>python
+Python 3.6.5 |Anaconda, Inc.| (default, Mar 29 2018, 13:32:41) [MSC v.1900 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+
+```
+
 
 * Script Mode
 
