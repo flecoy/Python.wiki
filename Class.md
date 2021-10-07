@@ -22,8 +22,9 @@ La traduction se fait “une fois pour toutes”. Dans ce cas, on parle de langa
 Un langage semi-interprété est traité par un interprète. Mais au lieu de traduire complètement le code source à chaque exécution, celui-ci est préalablement traduit dans un langage intermédiaire (bytecode) proche du langage machine, permettant ainsi de préserver de bonnes performances.
 
 * Haut Niveau
-
-Le langage haut niveau sera lisible par l’homme
+  * sera lisible par l’homme
+  * sera lisible par l’homme
+Le langage haut niveau 
 faciles à écrire et à compiler
 utilisent des compilateurs et des interpréteurs qui nécessitent un grand espace mémoire
 la recherche et la correction des erreurs sont plus faciles
