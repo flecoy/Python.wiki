@@ -77,3 +77,13 @@ Be careful not to fall off!
 | float         | utilisés pour stocker les réels (flottants)    |
 | str           | utilisés pour une suite de caractères   |
 | bool          | utilisés pour les booléens (True , False) |
+
+## Les Opérateurs de Comparaison
+
+| Type          |     Usage   |
+| :------------:| :-------------: | 
+| int           | utilisés pour stocker les entiers (integer)  |
+| float         | utilisés pour stocker les réels (flottants)    |
+| str           | utilisés pour une suite de caractères   |
+| bool          | utilisés pour les booléens (True , False) |
+
