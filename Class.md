@@ -35,8 +35,17 @@ Un langage semi-interprété est traité par un interprète. Mais au lieu de tra
   * la recherche des erreurs est difficile
   * le codage et la compilation prennent beaucoup de temps
 
-### Interactive Mode
+### Computation
 
+* Interactive Mode
+  * Exectuion du code via Python Shell 
+  * Ouvrir un outil de commande (cmd) et éxécuter python
+  * Primary Prompt = >>>
+  * Secondary Prompt = ...
+	* A utiliser dans le cas de conditions
+  
+
+* Script Mode
 
 ## Les Variables
 
