@@ -25,14 +25,15 @@ Un langage semi-interprété est traité par un interprète. Mais au lieu de tra
   * sera lisible par l’homme
   * sera facile à écrire et à compiler
   * utilise des compilateurs et des interpréteurs qui nécessitent un grand espace mémoire
-
-la recherche et la correction des erreurs sont plus faciles
-codage et la compilations ont beaucoup plus faciles et prennent beaucoup moins de temps
+  * facilite la recherche et la correction des erreurs
+  * facilite le codage et la compilation (rapidité d'éxécution)
 
 * Bas Niveau
-
-Le langage bas niveau est un programme lisible uniquement par la machine.
-programme rapide + code pas user-friendly
+  * lisible uniquement par la machine.
+  * sera difficile à écrire et à compiler
+  * est compact et nécéssite moins de mémoire
+  * la recherche des erreurs est difficile
+  * le codage et la compilation prennent beaucoup de temps
 
 ### Interactive Mode
 
