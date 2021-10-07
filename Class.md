@@ -22,7 +22,14 @@ La traduction se fait “une fois pour toutes”. Dans ce cas, on parle de langa
 Un langage semi-interprété est traité par un interprète. Mais au lieu de traduire complètement le code source à chaque exécution, celui-ci est préalablement traduit dans un langage intermédiaire (bytecode) proche du langage machine, permettant ainsi de préserver de bonnes performances.
 
 * Haut Niveau
+
+Le langage haut niveau sera lisible par l’homme
+programme lent + code user-friendly
+
 * Bas Niveau
+
+Le langage bas niveau est un programme lisible uniquement par la machine.
+programme rapide + code pas user-friendly
 
 ### Interactive Mode
 
