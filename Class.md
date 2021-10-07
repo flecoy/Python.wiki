@@ -9,20 +9,20 @@ Les vrais hackers cherchent à promouvoir dans leur domaine une certaine éthiqu
 ### Language
 
 
-..* Interprété 
+* Interprété 
 
 La traduction se fait en temps réel, lors de l’exécution. Dans ce cas, le langage est dit interprété et l’exécution du programme (script) nécessite la présence d’un interpréteur. L’un des avantages est qu’un même script peut être exécuté sur plusieurs plateformes différentes, en revanche la traduction (interprétation) du code à chaque exécution a un impact sur les performances.
 
-..* Compilé
+* Compilé
 
 La traduction se fait “une fois pour toutes”. Dans ce cas, on parle de langage compilé. Le code source du programme est traduit par un compilateur qui génère un fichier exécutable. Cela impose donc de compiler le programme pour chaque plateforme de destination.
 
-..* Semi-interprété 
+* Semi-interprété 
 
 Un langage semi-interprété est traité par un interprète. Mais au lieu de traduire complètement le code source à chaque exécution, celui-ci est préalablement traduit dans un langage intermédiaire (bytecode) proche du langage machine, permettant ainsi de préserver de bonnes performances.
 
-..* Haut Niveau
-..* Bas Niveau
+* Haut Niveau
+* Bas Niveau
 
 ### Interactive Mode
 
