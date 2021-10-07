@@ -23,10 +23,9 @@ Un langage semi-interprété est traité par un interprète. Mais au lieu de tra
 
 * Haut Niveau
   * sera lisible par l’homme
-  * sera lisible par l’homme
-Le langage haut niveau 
-faciles à écrire et à compiler
-utilisent des compilateurs et des interpréteurs qui nécessitent un grand espace mémoire
+  * sera facile à écrire et à compiler
+  * utilise des compilateurs et des interpréteurs qui nécessitent un grand espace mémoire
+
 la recherche et la correction des erreurs sont plus faciles
 codage et la compilations ont beaucoup plus faciles et prennent beaucoup moins de temps
 
