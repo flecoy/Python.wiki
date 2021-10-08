@@ -71,19 +71,50 @@ Be careful not to fall off!
 ## Les Variables
 
 
-| Type          |     Usage   |
-| :------------:| :-------------: | 
-| int           | utilisés pour stocker les entiers (integer)  |
-| float         | utilisés pour stocker les réels (flottants)    |
-| str           | utilisés pour une suite de caractères   |
-| bool          | utilisés pour les booléens (True , False) |
+| Type          |                     Usage                     |
+| :------------:| :-------------------------------------------: | 
+| int           | utilisés pour stocker les entiers (integer)   |
+| float         | utilisés pour stocker les réels (flottants)   |
+| str           | utilisés pour une suite de caractères         |
+| bool          | utilisés pour les booléens (True , False)     |
 
 ## Les Opérateurs de Comparaison
 
-| Type          |     Usage   |
-| :------------:| :-------------: | 
-| int           | utilisés pour stocker les entiers (integer)  |
-| float         | utilisés pour stocker les réels (flottants)    |
-| str           | utilisés pour une suite de caractères   |
-| bool          | utilisés pour les booléens (True , False) |
+* Arithmétiques
 
+| Opérateurs    |                   Description                 |
+| :------------:| :-------------------------------------------: | 
+| +             | Addition                                      |
+| -             | Soustraction                                  |
+| *             | Multiplication                                |
+| /             | Division                                      |
+| %             | Modulo (résultat Division Euclidienne)        |
+| **            | Puissance								        |
+| //             | Modulo (résultat Division Euclidienne)       |
+
+* Comparaisons
+
+| Opérateurs    |                   Description                 |
+| :------------:| :-------------------------------------------: | 
+| ==            | Egal                                          |
+| !=            | Différent de                                  |
+| >             | Supérieur à                                   |
+| <             | Inférieur à                                   |
+| >=            | Supérieur ou égal à                           |
+| <=            | Inférieur ou égal à                           |
+
+
+* Affectations
+
+| Opérateurs    |     Exemple     |     Equivalent à     |                                            Description                                            |
+| :------------:| :-------------: |:-------------------: | :-----------------------------------------------------------------------------------------------: |
+| =             | x = 1           | x = 1                | Affecte 1 à la variable x                                                                         |
+| +=            | x += 1          | x = x + 1            | Ajoute 1 à la dernière valeur connue de x et affecte la nouvelle valeur (l’ancienne + 1) à x      |
+| -=            | x -= 1          | x = x - 1            | Enlève 1 à la dernière valeur connue de x et affecte la nouvelle valeur à x                       |
+| *=            | x *= 1          | x = x * 1            | Mutliplie par 2 la dernière valeur connue de x et affecte la nouvelle valeur à x                  |
+| /=            | x /= 2          | x = x / 2            | Divise par 2 la dernière valeur connue de x et affecte la nouvelle valeur à x                     |
+| %=            | x %= 2          | x = x % 2            | Calcule le reste de la division entière de x par 2 et affecte ce reste à x                        |
+| //=           | x //= 2         | x = x // 2           | Calcule le résultat entier de la division de x par 2 et affecte ce résultat à x                   |
+| **=           | x **= 4         | x = x ** 4           | Elève x à la puissance 4 et affecte la nouvelle valeur dans x                                     |
+
+* Affectations Combinées
