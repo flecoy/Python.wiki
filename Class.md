@@ -107,6 +107,12 @@ Be careful not to fall off!
 | >=            | Supérieur ou égal à                           |
 | <=            | Inférieur ou égal à                           |
 
+* Sur chaîne de Caractères
+
+| Opérateurs    |                   Description                 |
+| :------------:| :-------------------------------------------: | 
+| +             | Addition  (Concatenation)                     |
+| *             | Multiplication (Répétition)                   |
 
 * Affectations
 
