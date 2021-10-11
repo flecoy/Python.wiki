@@ -82,15 +82,15 @@ Be careful not to fall off!
 
 * Arithmétiques
 
-| Opérateurs    |                   Description                 |
-| :------------:| :-------------------------------------------: | 
-| +             | Addition                                      |
-| -             | Soustraction                                  |
-| *             | Multiplication                                |
-| /             | Division                                      |
-| %             | Modulo (résultat Division Euclidienne)        |
-| **            | Puissance								        |
-| //             | Modulo (résultat Division Euclidienne)       |
+| Opérateurs    |                    Description                   |
+| :------------:| :----------------------------------------------: | 
+| +             | Addition                                         |
+| -             | Soustraction                                     |
+| *             | Multiplication                                   |
+| /             | Division                                         |
+| %             | Modulo (résultat Division Euclidienne)           |
+| **            | Puissance		          	           |
+| //            | Division Entière (résultat Division Euclidienne) |
 
 * Comparaisons
 
