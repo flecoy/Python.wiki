@@ -141,3 +141,11 @@ Be careful not to fall off!
   * supprime le retour à ligne
   * permet un contrôle des print
   * `print(" xxxx " , end=" ")`
+
+
+### Listes
+
+* Structure de données qui contient une série de valeurs
+* Déclarées par une série de valeurs
+  * Guillemets simples ou doubles si chaînes de caractères
+* Encadrées par des `[ ]`
