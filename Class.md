@@ -135,4 +135,4 @@ Be careful not to fall off!
 
 * La fonction `print()`
   * affiche l'argument qu'on lui passe entre parenthèses **et** un retour à ligne
-  * 'print(args, sep=" ",end="\n")'
+  * `print(args, sep=" ",end="\n")`
