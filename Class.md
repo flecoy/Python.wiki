@@ -137,7 +137,7 @@ Be careful not to fall off!
 | #             | commentaire                                      |
 | [ ]           | création d'une liste                             |
 | { }           | création d'un dictionnaire                       |
-| ( )           | créatio d'un tuple                               |
+| ( )           | création d'un tuple                              |
 
 ```python
 
