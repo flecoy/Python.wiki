@@ -131,8 +131,10 @@ Be careful not to fall off!
 
 ## Les Fonctions
 
-### Print
+### Affichage
 
 * La fonction `print()`
   * affiche l'argument qu'on lui passe entre parenthèses **et** un retour à ligne
   * `print(args, sep=" ",end="\n")`
+
+* La fonction `end`
