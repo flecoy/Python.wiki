@@ -138,3 +138,6 @@ Be careful not to fall off!
   * `print(args, sep=" ",end="\n")`
 
 * La fonction `end`
+  * supprime le retour à ligne
+  * permet un contrôle des print
+  * `print(" xxxx " , end=" ")`
