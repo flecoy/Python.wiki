@@ -139,16 +139,16 @@ Be careful not to fall off!
 | { }           | création d'un dictionnaire                       |
 | ( )           | créatio d'un tuple                               |
 
-```python:
->>> type({})
+```{python}
+type({})
 <type 'dict'>
->>> type([])
+type([])
 <type 'list'>
->>> type({1, 2})
+type({1, 2})
 <type 'set'>
->>> type({1: 2})
+type({1: 2})
 <type 'dict'>
->>> type([1, 2])
+type([1, 2])
 <type 'list'>
 
 ```
