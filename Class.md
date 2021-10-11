@@ -139,7 +139,8 @@ Be careful not to fall off!
 | { }           | création d'un dictionnaire                       |
 | ( )           | créatio d'un tuple                               |
 
-```{python}
+```python
+
 type({})
 <type 'dict'>
 type([])
