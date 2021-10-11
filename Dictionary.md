@@ -12,3 +12,8 @@
   <dt>Identation</dt>
   <dd>Les fonctions Python n'ont pas de begin ou end explicites, ni d'accolades qui pourraient marquer là ou commence et ou se termine le code de la fonction. Le seul délimiteur est les deux points («:») et l'indentation du code lui-même</dd>
 
+  <dt>Shell</dt>
+  <dd>Un shell est un interpréteur de commandes interactif permettant d'interagir avec l'ordinateur. On utilisera le shell pour lancer l'interpréteur Python</dd>
+
+
+
