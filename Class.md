@@ -144,6 +144,25 @@ Be careful not to fall off!
   * `print(" xxxx " , end=" ")`
 
 
+
+### Chaînes de Caractères
+
+| Opérateurs    |                    Description                   |
+| :------------:| :----------------------------------------------: | 
+| \n            | saut de ligne                                    |
+| \t            | tabulation                                       |
+| \b            | « backspace »                                    |
+| \a            | « bip »                                          |
+| \'            | « ' »                                            |
+| \"            | « " »                                            |
+| \\            | « \ »                                            |
+
+
+* Pour déclarer une chaîne de caractères : 
+   * `'...'` : guillemets simples
+   * `"..."` : guillemets doubles
+
+
 ### Listes
 
 * Structure de données qui contient une série de valeurs
