@@ -130,6 +130,15 @@ Be careful not to fall off!
 
 ## Les Fonctions
 
+### Conventions
+
+| Opérateurs    |                    Description                   |
+| :------------:| :----------------------------------------------: | 
+| #             | commentaire                                      |
+| [ ]           | création d'une liste                             |
+| { }           | création d'un dictionnaire                       |
+| ( )           | créatio d'un tuple                               |
+
 ### Affichage
 
 * La fonction `print()`
