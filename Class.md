@@ -2,6 +2,7 @@
 
 Support : [Python 3](https://inforef.be/swi/download/apprendre_python3_5.pdf)  
 Autres liens : [Python_Paris Diderot](https://python.sdv.univ-paris-diderot.fr/13_dictionnaires_tuples/)  
+[Pierre Giraud](https://www.pierre-giraud.com/python-apprendre-programmer-cours/)
 
 Practice : [CodeAcademy](https://www.codecademy.com/)  
 [HackerRank](https://www.hackerrank.com/)  
@@ -158,6 +159,11 @@ type([1, 2])
 <type 'list'>
 
 ```
+
+* Les listes sont des collections d’éléments ordonnés et altérables qui peuvent contenir plusieurs fois la même valeur ;
+* Les tuples sont des collections d’éléments ordonnés et immuables qui peuvent contenir plusieurs fois la même valeur ;
+* Les dictionnaires sont des collection d’éléments non ordonnés mais indexés avec des clefs de notre choix et altérables qui n’acceptent pas de contenir plusieurs fois le même élément ;
+* Les ensembles sont des collections d’éléments non ordonnées, non indexés et non modifiables qui n’acceptent pas de contenir plusieurs fois le même élément.
 
 ### Affichage
 
