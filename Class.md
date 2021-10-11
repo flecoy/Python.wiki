@@ -78,7 +78,7 @@ Be careful not to fall off!
 | str           | utilisés pour une suite de caractères         |
 | bool          | utilisés pour les booléens (True , False)     |
 
-* Utilisation du caractère « \ » _(antislash)_
+* Utilisation du caractère « \ » _(backslash)_
   * Il permet d’écrire sur plusieurs lignes une commande qui serait trop longue pour tenir sur une seule
   * À l’intérieur d’une chaîne de caractères, l’antislash permet d’insérer un certain nombre de codes spéciaux (sauts à la ligne, apostrophes, guillemets, etc.)
 
