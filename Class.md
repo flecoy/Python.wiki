@@ -154,3 +154,19 @@ Be careful not to fall off!
   * ce numéro est un **index**
   * les index d'une liste _n_ commence à 0 et se termine à _n_-1
 
+* Une liste peut être indéxée avec des nombres négatifs
+  * les nombres négatifs reviennent à compter à partir de la fin 
+
+#### Fonctions associées aux listes
+
+* `len()`
+  * connaître la longueur d'une liste
+
+* `range()`
+  * génère des nombres entiers compris dans un internvalle
+  * `range([début,] fin[, pas])`
+
+* `list()`
+  * permet d'obtenir une liste de nombre entier (fonctionne avec la fonction `range()`)
+
+
