@@ -128,3 +128,10 @@ Be careful not to fall off!
 | **=           | x **= 4         | x = x ** 4           | Elève x à la puissance 4 et affecte la nouvelle valeur dans x                                     |
 
 * Affectations Combinées
+
+## Les Fonctions
+
+### Print
+
+* La fonction 
+  * affiche l'argument qu'on lui passe entre parenthèses **et** un retour à ligne
