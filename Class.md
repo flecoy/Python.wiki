@@ -136,6 +136,9 @@ Be careful not to fall off!
 
 ## Les Fonctions
 
+Les fonctions permettent en effet de décomposer un programme complexe en une série de sous-programmes plus simples, lesquels peuvent à leur tour être décomposés en fragments plus petits, et ainsi de suite.
+
+
 ### Conventions
 
 | Opérateurs    |                    Description                   |
