@@ -149,3 +149,8 @@ Be careful not to fall off!
 * Déclarées par une série de valeurs
   * Guillemets simples ou doubles si chaînes de caractères
 * Encadrées par des `[ ]`
+
+* On peut appeler les éléments d'une liste par leur numéro
+  * ce numéro est un **index**
+  * les index d'une liste _n_ commence à 0 et se termine à _n_-1
+
