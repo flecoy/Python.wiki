@@ -133,5 +133,5 @@ Be careful not to fall off!
 
 ### Print
 
-* La fonction 
+* La fonction `print()`
   * affiche l'argument qu'on lui passe entre parenthèses **et** un retour à ligne
