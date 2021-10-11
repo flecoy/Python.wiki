@@ -186,9 +186,9 @@ type([1, 2])
 | \t            | tabulation                                       |
 | \b            | « backspace »                                    |
 | \a            | « bip »                                          |
-| \'            | « ' »                                            |
-| \"            | « " »                                            |
-| \\            | « \ »                                            |
+| \\'            | « ' »                                            |
+| \\"            | « " »                                            |
+| \\\            | « \ »                                            |
 
 
 * Pour déclarer une chaîne de caractères : 
