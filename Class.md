@@ -139,6 +139,20 @@ Be careful not to fall off!
 | { }           | création d'un dictionnaire                       |
 | ( )           | créatio d'un tuple                               |
 
+```
+>>> type({})
+<type 'dict'>
+>>> type([])
+<type 'list'>
+>>> type({1, 2})
+<type 'set'>
+>>> type({1: 2})
+<type 'dict'>
+>>> type([1, 2])
+<type 'list'>
+
+```
+
 ### Affichage
 
 * La fonction `print()`
