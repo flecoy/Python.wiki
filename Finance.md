@@ -20,7 +20,9 @@ The future value  FV  with simple interest is calculated as:
 $$ FV = P \times (1 + r \times t) $$
 
 where:
-*
+ 
+*  
+
   * P  is the principal (initial amount of the investment),
   * r  is the annual interest rate (expressed as a decimal),
   * t  is the time in years.
