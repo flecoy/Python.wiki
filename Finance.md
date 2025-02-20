@@ -10,7 +10,7 @@ Support :
 
 The future value of an investment is the total amount you can expect to receive at a future date, accounting for accrued interest or returns. It can be calculated using different formulas depending on the type of interest or return.
 
-#### Simple Interest
+Simple Interest
 
 Simple interest is calculated only on the initial amount of the investment (the principal). The formula for future value with simple interest is:
 
@@ -28,7 +28,7 @@ where:
 
 
 
-* Compound Interest
+#### Compound Interest
 
 Compound interest is calculated on the initial principal and also on the accumulated interest from previous periods. The formula for future value with compound interest is:
 
@@ -39,7 +39,7 @@ $$ FV = P \times (1 + \frac{r}{n})^{n \times t} $$
 
 where:
  
-* &nbsp;       
+     
   *  n  is the number of times that interest is compounded per year.
 
 ***
