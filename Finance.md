@@ -21,7 +21,7 @@ $$ FV = P \times (1 + r \times t) $$
 
 where:
  
-*  
+*  Ge
 
   * P  is the principal (initial amount of the investment),
   * r  is the annual interest rate (expressed as a decimal),
