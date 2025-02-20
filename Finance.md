@@ -16,14 +16,14 @@ Simple interest is calculated only on the initial amount of the investment (the 
 
 > 
 
-The future value $ FV $ with simple interest is calculated as:
+The future value  FV  with simple interest is calculated as:
 
 $$ FV = P \times (1 + r \times t) $$
 
 where:
-- $ P $ is the principal (initial amount of the investment),
-- $ r $ is the annual interest rate (expressed as a decimal),
-- $ t $ is the time in years.
+-  P  is the principal (initial amount of the investment),
+-  r  is the annual interest rate (expressed as a decimal),
+-  t  is the time in years.
 
 > 
 
