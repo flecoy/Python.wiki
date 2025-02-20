@@ -42,4 +42,31 @@ where:
      
   *  n  is the number of times that interest is compounded per year.
 
-***
+
+
+
+#### Future Value of an Annuity
+
+The future value $ FV $ of an annuity is calculated as:
+
+$$ FV = C \times \frac{(1 + r)^t - 1}{r} $$
+
+where:
+- $ C $ is the amount of each regular payment,
+- $ r $ is the interest rate per period,
+- $ t $ is the total number of periods.
+
+#### Future Value of an Annuity with Compound Interest**
+
+The future value $ FV $ of an annuity with compound interest is calculated as:
+
+$$ FV = C \times \frac{(1 + \frac{r}{n})^{n \times t} - 1}{\frac{r}{n}} $$
+
+where:
+- $ C $ is the amount of each regular payment,
+- $ r $ is the annual interest rate (expressed as a decimal),
+- $ n $ is the number of compounding periods per year,
+- $ t $ is the total number of years.
+
+
+
