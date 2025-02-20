@@ -84,14 +84,10 @@ where:
 - $ r $ is the discount rate (expressed as a decimal).
 - $ t $ is the time period (usually in years) until the cash flow is received.
 
-The discount factor is used to calculate the present value ($ PV $) of a future cash flow ($ CF $) using the formula:
+The discount factor is used to calculate the present value (PV) of a future cash flow (CF) using the formula:
 
-\[ 
-PV = CF \times DF 
-\]
+$$\[PV = CF \times DF\] $$
 
 or, substituting the discount factor formula:
 
-\[ 
-PV = \frac{CF}{(1 + r)^t} 
-\]
+$$\[PV = \frac{CF}{(1 + r)^t}\]$$
