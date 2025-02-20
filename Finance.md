@@ -73,4 +73,27 @@ where:
 -  t  is the total number of years.
 
 
+#### Discount Factor
 
+The **discount factor** is a financial metric used to determine the present value of a future cash flow. It reflects the time value of money, which is the concept that money available today is worth more than the same amount in the future due to its potential earning capacity.
+
+\[ 
+DF = \frac{1}{(1 + r)^t} 
+\]
+
+where:
+- $ DF $ is the discount factor.
+- $ r $ is the discount rate (expressed as a decimal).
+- $ t $ is the time period (usually in years) until the cash flow is received.
+
+The discount factor is used to calculate the present value ($ PV $) of a future cash flow ($ CF $) using the formula:
+
+\[ 
+PV = CF \times DF 
+\]
+
+or, substituting the discount factor formula:
+
+\[ 
+PV = \frac{CF}{(1 + r)^t} 
+\]
