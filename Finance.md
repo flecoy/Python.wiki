@@ -24,6 +24,8 @@ where:
   * r  is the annual interest rate (expressed as a decimal),
   * t  is the time in years.
 
+* Haut Niveau
+  * sera lisible par l’homme
 
 * Compound Interest
 
