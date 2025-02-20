@@ -58,7 +58,7 @@ where:
 -  r  is the interest rate per period,
 -  t  is the total number of periods.
 
-#### Future Value of an Annuity with Compound Interest**
+#### Future Value of an Annuity with Compound Interest
 
 If payments are made at regular intervals and interest is compounded, the formula is slightly adjusted to account for compounding
 
