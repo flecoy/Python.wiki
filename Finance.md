@@ -10,7 +10,7 @@ Support :
 
 The future value of an investment is the total amount you can expect to receive at a future date, accounting for accrued interest or returns. It can be calculated using different formulas depending on the type of interest or return.
 
-* Simple Interest
+#### Simple Interest
 
 Simple interest is calculated only on the initial amount of the investment (the principal). The formula for future value with simple interest is:
 
