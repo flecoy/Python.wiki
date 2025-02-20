@@ -27,4 +27,16 @@ where:
 
 > 
 
+* Compound Interest
+
+Compound interest is calculated on the initial principal and also on the accumulated interest from previous periods. The formula for future value with compound interest is:
+
+
+The future value $ FV $ with compound interest is calculated as:
+
+$$ FV = P \times (1 + \frac{r}{n})^{n \times t} $$
+
+where:
+- $ n $ is the number of times that interest is compounded per year.
+
 ***
