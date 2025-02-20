@@ -38,6 +38,8 @@ The future value $ FV $ with compound interest is calculated as:
 $$ FV = P \times (1 + \frac{r}{n})^{n \times t} $$
 
 where:
-- $ n $ is the number of times that interest is compounded per year.
+ 
+* &nbsp;       
+  *  n  is the number of times that interest is compounded per year.
 
 ***
